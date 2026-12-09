@@ -69,4 +69,7 @@ The pipeline was run from a clean copy of this repository and compared with the 
 
 ## Licence and citation
 
-To be added on publication.
+- **Code:** MIT licence (`LICENSE`).
+- **Data** (`data/`): CC BY 4.0 (`data/LICENSE.md`; third-party data keep their own terms).
+
+Please cite the paper (reference to be added on publication) and the Zenodo records for the code and data.
