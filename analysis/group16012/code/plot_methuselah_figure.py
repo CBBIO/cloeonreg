@@ -51,8 +51,7 @@ for y0, y1, lab, col in ((0, k, "Methuselah-like\nconserved (7843)", G78), (k, n
     axA.annotate("", xy=(-1.95, y0 + .1), xytext=(-1.95, y1 - .1), xycoords="data", arrowprops=dict(arrowstyle="-", color=col, lw=2), annotation_clip=False)
     axA.text(-2.15, (y0 + y1) / 2, lab, rotation=90, ha="center", va="center", fontsize=7, color=col, fontweight="bold", clip_on=False)
 fig.text(0.005, 0.975, "A  Expression of the two Methuselah-like groups", fontsize=9, fontweight="bold")
-axA.text(0, n + 1.0, "R = regenerating; C = control. Heatmap: group means of within-gene standardised log2(normalised count + 1).\n"
-         "S1 log2FC: bold = DE at stage 1 (adjusted p < 0.05, |log2FC| ≥ 1). Teal = significant early interaction; ΔΔ = interaction coefficient; q = adjusted p.", fontsize=6, va="top")
+# panel-A key (R/C, bold, teal, ΔΔ, q) is given in the figure legend (moved from the figure, 9 Dec 2026)
 # ---- B
 sub = gs[1].subgridspec(2, 3, hspace=.75, wspace=.32)
 top3 = ev[ev.grp == "7843"].nlargest(3, "stage1_DE_log2FC").gene.tolist()
