@@ -43,10 +43,10 @@ ax.text(.01, -.02, "Coral: nine GO-driving models and strand arrow; gray: other 
 ax = fig.add_subplot(gs[1, :]); ax.set_title("B   Pairwise amino-acid identity with known Yellow/MRJP proteins", loc="left", weight="bold", fontsize=14, pad=12)
 rows = list(ident.index[:10]); cols = list(ident.columns)
 v = ident.loc[rows, cols].to_numpy(float)
-im = ax.imshow(v, cmap="viridis", vmin=15, vmax=100, aspect="auto")
+im = ax.imshow(v, cmap="YlOrRd", vmin=15, vmax=100, aspect="auto")   # same colour scale as Supplementary Fig. 7D
 ax.set_yticks(range(len(rows)), rows, fontsize=9); ax.set_xticks(range(len(cols)), cols, rotation=60, ha="right", fontsize=8.5)
 for i in range(len(rows)):
-    for j in range(len(cols)): ax.text(j, i, f"{v[i, j]:.0f}", ha="center", va="center", fontsize=6.8, color="white" if v[i, j] < 50 else "black")
+    for j in range(len(cols)): ax.text(j, i, f"{v[i, j]:.0f}", ha="center", va="center", fontsize=6.8, color="black")
 for xb in (8.5, 9.5, 23.5): ax.axvline(xb, color="white", lw=2.2)
 ax.axhline(8.5, color="white", lw=2.2)
 for x0, x1, lab in ((0, 8, "C. dipterum group 16172"), (9, 9, "C. dipterum\nyellow-h-like"), (10, 23, "D. melanogaster yellow family"), (24, 32, "Apis mellifera MRJP1–9")):
