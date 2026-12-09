@@ -18,8 +18,8 @@ allold = pd.read_csv(T / "03_YELLOW_G2_ALL_GROUP_GENOMIC_LOCI.tsv", sep="\t"); n
 review = pd.read_csv(T / "03_YELLOW_G2_NINE_CROSS_ASSEMBLY_REVIEW.tsv", sep="\t")
 ident = pd.read_csv(HERE / "results/identity_matrix_33.tsv", sep="\t").set_index("protein")
 scaffolds = sorted(nine.scaffold_name.unique(), key=lambda s: int(s.split("s")[-1]))
-fig = plt.figure(figsize=(17.5, 15.5))
-gs = fig.add_gridspec(3, 2, height_ratios=[1, 1.05, 0.95], width_ratios=[1.25, 1], hspace=.42, wspace=.30)
+fig = plt.figure(figsize=(17.5, 16.5))
+gs = fig.add_gridspec(3, 2, height_ratios=[1, 1.05, 0.95], width_ratios=[1.25, 1], hspace=.55, wspace=.30)
 # A
 ax = fig.add_subplot(gs[0, :]); ax.set_title("A   Nine GO-annotated identified genes on original CLODIP2 scaffolds", loc="left", weight="bold", fontsize=15)
 for i, scaf in enumerate(scaffolds):
@@ -55,7 +55,7 @@ ax.set_ylim(len(rows) - .5, -1.6)
 for s in ax.spines.values(): s.set_visible(False)
 cb = fig.colorbar(im, ax=ax, fraction=.025, pad=.01); cb.set_label("% global identity")
 # C
-ax = fig.add_subplot(gs[2, 0]); ax.set_title("C   Newer assembly: provisional matches", loc="left", weight="bold", fontsize=14, pad=12)
+ax = fig.add_subplot(gs[2, 0]); ax.set_title("C   Newer assembly: best protein matches", loc="left", weight="bold", fontsize=14, pad=12)
 rev = review.sort_values("top_new_start")
 for i, r in enumerate(rev.itertuples()):
     y = 8 - i; ax.scatter(r.top_new_start / 1e6, y, s=55, color=BLUE)
