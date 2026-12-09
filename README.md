@@ -72,4 +72,7 @@ The pipeline was run from a clean copy of this repository and compared with the 
 - **Code:** MIT licence (`LICENSE`).
 - **Data** (`data/`): CC BY 4.0 (`data/LICENSE.md`; third-party data keep their own terms).
 
-Please cite the paper (reference to be added on publication) and the Zenodo records for the code and data.
+**Data DOI:** [10.5281/zenodo.25016610](https://doi.org/10.5281/zenodo.25016610). The record contains the annotation files, counts,
+DE results, orthology data and sequences.
+
+Please cite the paper (reference to be added on publication) and the Zenodo data record.
