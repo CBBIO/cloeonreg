@@ -30,7 +30,7 @@ for i, scaf in enumerate(scaffolds):
     focus_order = {g: j for j, g in enumerate(sorted(focus.gene))}
     for _, r in group.iterrows():
         x = .08 + .8 * (r.start_1based - lo) / (hi - lo); x2 = .08 + .8 * (r.end_1based - lo) / (hi - lo); f = r.gene in set(focus.gene)
-        ax.plot([x, x2], [y, y], transform=ax.get_yaxis_transform(), color=VERM if f else "#9AA6AD", lw=5 if f else 2, solid_capstyle="round")
+        ax.plot([x, x2], [y, y], transform=ax.get_yaxis_transform(), color=VERM if f else "#202020", lw=5 if f else 2, solid_capstyle="round")
         if f:
             ax.scatter([x2 if r.strand == "+" else x], [y], transform=ax.get_yaxis_transform(), marker=">" if r.strand == "+" else "<", s=26, color=VERM, zorder=4)
             ax.text((x + x2) / 2, y + .16 + (.17 if focus_order[r.gene] % 2 else 0), r.gene, transform=ax.get_yaxis_transform(), fontsize=9, ha="center", color=DARK)
@@ -38,7 +38,7 @@ for i, scaf in enumerate(scaffolds):
     ax.text(.88, y - .25, f"{int(hi):,} bp", transform=ax.get_yaxis_transform(), fontsize=9, ha="right")
     ax.text(.01, y, scaf, transform=ax.get_yaxis_transform(), fontsize=11, ha="left", va="center")
 ax.set_ylim(.35, len(scaffolds) + .75); ax.set_xlim(0, 1); ax.axis("off")
-ax.text(.01, -.02, "Coral: nine GO-driving models and strand arrow; gray: other group-16172 models. Each scaffold uses its own labeled coordinate ruler.", transform=ax.transAxes, fontsize=10)
+# key (coral / black models, per-scaffold ruler) is given in the figure legend (moved from the figure, 9 Dec 2026)
 # B
 ax = fig.add_subplot(gs[1, :]); ax.set_title("B   Pairwise amino-acid identity with known Yellow/MRJP proteins", loc="left", weight="bold", fontsize=14, pad=12)
 rows = list(ident.index[:10]); cols = list(ident.columns)
