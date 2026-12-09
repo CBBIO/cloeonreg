@@ -1,0 +1,16 @@
+import(methods)
+import(AnnotationDbi)
+
+### Only put what is statically exported here. All the AnnObj instances
+### created at load time are dynamically exported (refer to R/zzz.R for
+### the details).
+export(
+    org.Cdipterum.eg,
+    org.Cdipterum.eg_dbconn,
+    org.Cdipterum.eg_dbfile,
+    org.Cdipterum.eg_dbschema,
+    org.Cdipterum.eg_dbInfo,
+
+    org.Cdipterum.egORGANISM
+)
+

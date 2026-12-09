@@ -1,0 +1,13 @@
+Package: org.Cdipterum.eg.db
+Title: Genome wide annotation for Cloeon dipterum
+Description: Genome wide annotation for Cloeon dipterum, primarily based on mapping using Entrez Gene identifiers.
+Version: 0.1
+Author: Some One <so@someplace.org>
+Maintainer: Some One <so@someplace.org>
+Depends: R (>= 2.7.0), methods, AnnotationDbi (>= 1.60.2)
+Suggests: DBI, annotate, RUnit
+License: Artistic-2.0
+organism: Cloeon dipterum
+species: Cloeon dipterum
+biocViews: OrgDb, annotation
+

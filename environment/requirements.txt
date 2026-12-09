@@ -1,0 +1,8 @@
+# Python >= 3.10 (tested with 3.12)
+pandas
+numpy
+scipy
+openpyxl
+matplotlib
+biopython
+pillow

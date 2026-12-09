@@ -1,0 +1,11 @@
+contrast	genes	tested	padj_nonmissing	fdr_005	fdr_005_lfc1	original_file	original_rows	max_abs_lfc_diff	same_gene_ids
+global_numeric_stage_lrt	13815	13800	10860	0	0	/private/tmp/derepro/data/archived_results/deseq2_FC1/change_with_time.tsv	13894	2.66197109722142	FALSE
+stage_0_regeneration_vs_control	13815	13799	13531	1399	943	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_0_control_vs_regeneration.tsv	13894	3.71620412961339	FALSE
+stage_1_regeneration_vs_control	13815	13693	13158	228	182	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_1_control_vs_regeneration.tsv	13894	13.8639175863473	FALSE
+stage_2_regeneration_vs_control	13815	13774	12170	74	47	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_2_control_vs_regeneration.tsv	13894	13.3837428082252	FALSE
+time_0_1_control	13815	13805	13001	1045	735	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_0_1_control.tsv	13894	4.48881558932075	FALSE
+time_0_1_regeneration	13815	13805	13001	2385	1625	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_0_1_regeneration.tsv	13894	14.0981466459758	FALSE
+time_0_1_interactions	13815	13805	13269	214	206	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_0_1_interactions.tsv	13894	14.0898336369115	FALSE
+time_1_2_control	13815	13793	12187	830	620	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_1_2_control.tsv	13894	4.94028317096168	FALSE
+time_1_2_regeneration	13815	13793	12454	2055	1128	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_1_2_regeneration.tsv	13894	13.1698565888986	FALSE
+time_1_2_interactions	13815	13793	13793	6	6	/private/tmp/derepro/data/archived_results/deseq2_FC1/time_1_2_interactions.tsv	13894	13.1594405608225	FALSE
