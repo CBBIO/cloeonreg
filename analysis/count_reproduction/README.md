@@ -14,8 +14,12 @@ the differential-expression results?
 - Per-sample totals within +0.1–0.4%; per-sample Pearson correlation (log counts) ≥ 0.9977; 51% of cells identical.
 - 71% of expressed genes are within 1% of the published totals. Most of the remaining differences are in multi-copy genes, where the
   aligner places reads differently.
-- Changing the annotation (GTF exons instead of GFF genes) or counting multi-mapping reads does not change the agreement, so the residual
-  differences come from the aligner version (the published matrix used Rsubread 2.4.0; `read_processing/control_rsubread240.sh`).
+- Changing the annotation (GTF exons instead of GFF genes) or counting multi-mapping reads does not change the agreement.
+- **Control with Rsubread 2.4.0**, the version used for the published matrix (`read_processing/control_rsubread240.sh`;
+  `data/counts_gff_gene_pe_nomulti_rsubread240.tsv`): the same agreement (51% identical cells, totals +0.09–0.39%). The two re-runs
+  agree with each other (93% identical cells, totals within 0.02%), and the GFF gene records match an independent copy of the
+  annotation. The residual differences therefore lie upstream of counting and are not due to the aligner version or the
+  annotation. They are most likely in the exact read files or genome index used for the published BAMs, which were not recorded.
 
 ## DESeq2 on the reproduced counts (`analysis/differential_expression/code/01_reproduce_deseq2.R`, unchanged)
 

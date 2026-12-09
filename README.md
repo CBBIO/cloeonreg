@@ -50,8 +50,8 @@ tables go to `outputs/`.
 
 ENA PRJEB69285: 40 paired-end lane runs. `read_processing/fetch.sh` downloads them and `read_processing/align_and_count.sh` produces
 the count matrix (Rsubread: `align` + `featureCounts` on GFF genes, read pairs, no multi-mapping reads). A re-run reproduces
-`data/rnaseq_input/counts_genes.csv` within 0.1–0.4% per sample, and DESeq2 recovers 93–100% of the DE genes
-(`analysis/count_reproduction/README.md`).
+`data/rnaseq_input/counts_genes.csv` within 0.1–0.4% per sample (with Rsubread 2.24.0 and with the published 2.4.0),
+and DESeq2 recovers 93–100% of the DE genes (`analysis/count_reproduction/README.md`).
 
 ## Reproducibility
 
